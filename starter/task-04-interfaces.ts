@@ -33,4 +33,27 @@
 
 // TODO: secondCase (з owner / with owner) — export const secondCase: TestCase = ...
 
+export interface TestCase {
+  id: number;
+  name: string;
+  status: "passed" | "failed" | "skipped";
+  owner?: string;
+  tags: string[];
+}
+
+export const firstCase: TestCase = {
+  id: 1,
+  name: "Login test",
+  status: "passed",
+  tags: ["smoke", "auth"],
+};
+
+export const secondCase: TestCase = {
+  id: 2,
+  name: "Checkout test",
+  status: "failed",
+  owner: "Zlata",
+  tags: ["regression", "checkout"],
+};
+
 export {};
